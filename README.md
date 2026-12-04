@@ -5,7 +5,7 @@ This project is a joke I wanted to convert text into minecraft enchanting langua
 ## ABOUT PROJECT
 
 Project structure
-
+```
 lib
 ├── constants
 │   └── colors.dart
@@ -18,6 +18,7 @@ lib
     ├── bottom_nav_bar.dart
     ├── button.dart
     └── textfield.dart
+```
 
 For enchant lang I have used these:
 
@@ -51,3 +52,6 @@ final Map<String, String> enchantment = {
     'z': 'ᙑ',
   };
 ```
+
+# Video
+https://github.com/AniDevWired/Enchant/blob/main/demo.mp4
