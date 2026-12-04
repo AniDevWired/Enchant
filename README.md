@@ -54,4 +54,4 @@ final Map<String, String> enchantment = {
 ```
 
 # Video
-https://github.com/AniDevWired/Enchant/blob/main/demo.mp4
+https://github.com/user-attachments/assets/deb4a0c7-812f-4186-91c2-bef6cf81ac89
