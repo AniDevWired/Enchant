@@ -28,11 +28,11 @@ class _BottomNavBarState extends State<BottomNavBar> {
         currentIndex: currentIndex,
         items: [
           BottomNavigationBarItem(
-            icon: Icon(Icons.lock),
+            icon: const Icon(Icons.lock),
             label: "TXT->MC",
           ),
           BottomNavigationBarItem(
-            icon: Icon(Icons.lock_open),
+            icon: const Icon(Icons.lock_open),
             label: "MC->TXT",
           ),
         ],

@@ -89,10 +89,10 @@ class _EnchantState extends State<Enchant> {
                 readOnly: false,
               ),
 
-              SizedBox(height: 20),
+              const SizedBox(height: 20),
 
               // Lable
-              Text(
+              const Text(
                 "Enchantment Text Appears Here",
                 style: TextStyle(color: primary, fontSize: 16),
               ),
@@ -106,7 +106,7 @@ class _EnchantState extends State<Enchant> {
                 child: Text(getStr()),
               ),
 
-              SizedBox(height: 20),
+              const SizedBox(height: 20),
 
               // Copy to ClipBoard
               MyCustomButton(
@@ -115,7 +115,7 @@ class _EnchantState extends State<Enchant> {
                   Clipboard.setData(ClipboardData(text: getStr())).then((_) {
                     ScaffoldMessenger.of(context).showSnackBar(
                       SnackBar(
-                        content: Text(
+                        content: const Text(
                           "Copied",
                           textAlign: TextAlign.center,
                           style: TextStyle(color: primary, fontSize: 16),

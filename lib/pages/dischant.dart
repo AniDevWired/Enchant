@@ -61,6 +61,7 @@ class _DisenchantState extends State<Disenchant> {
     return newStr;
   }
 
+  // paste from clipboard function
   void pasteText() async {
     // get data
     ClipboardData? data = await Clipboard.getData('text/plain');
@@ -100,10 +101,10 @@ class _DisenchantState extends State<Disenchant> {
                 readOnly: true,
               ),
 
-              SizedBox(height: 20),
+              const SizedBox(height: 20),
 
               // Lable
-              Text(
+              const Text(
                 "Disenchantment Text Appears Here",
                 style: TextStyle(color: primary, fontSize: 16),
               ),
@@ -117,15 +118,15 @@ class _DisenchantState extends State<Disenchant> {
                 child: Text(newStr1)
               ),
 
-              SizedBox(height: 20),
+              const SizedBox(height: 20),
 
-              // Copy to ClipBoard
+              // Paste from ClipBoard
               MyCustomButton(
                 text: "Paste FROM Clipboard",
                 onTap: pasteText,
               ),
 
-              SizedBox(height: 20,),
+              const SizedBox(height: 20,),
 
               // Clear Disenchant Text Field
               MyCustomButton(
