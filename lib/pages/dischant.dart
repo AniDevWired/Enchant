@@ -92,9 +92,9 @@ class _DisenchantState extends State<Disenchant> {
           child: Column(
             mainAxisAlignment: MainAxisAlignment.center,
             children: [
-              // Enter Text Area
+              // Minecraft Text Area
               MyCustomTextField(
-                hintText: "enter text",
+                hintText: "Minecraft text",
                 obscureText: false,
                 controller: _controller,
                 enableSuggestions: true,
