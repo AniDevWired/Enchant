@@ -2,5 +2,52 @@
 
 This project is a joke I wanted to convert text into minecraft enchanting language LOL
 
-# APK!!
-here: https://drive.google.com/file/d/1qbisEz2gkj6j_Wi2r23Qx0TNgA2QCjTn/view?usp=drive_link
+## ABOUT PROJECT
+
+Project structure
+
+lib
+├── constants
+│   └── colors.dart
+├── main.dart
+├── pages
+│   ├── dischant.dart
+│   └── enchant.dart
+└── utils
+    ├── appbar.dart
+    ├── bottom_nav_bar.dart
+    ├── button.dart
+    └── textfield.dart
+
+For enchant lang I have used these:
+
+```js
+final Map<String, String> enchantment = {
+    'a': 'ᔑ',
+    'b': 'ʖ',
+    'c': 'ᓵ',
+    'd': '↸',
+    'e': 'ᒷ',
+    'f': '⎓',
+    'g': '⊣',
+    'h': '⍑',
+    'i': '╎',
+    'j': '⋮',
+    'k': 'ꖌ',
+    'l': 'ꖎ',
+    'm': 'ᒲ',
+    'n': 'ℸ',
+    'o': '⌑',
+    'p': '⊍',
+    'q': '‽',
+    'r': 'ᑑ',
+    's': '∷',
+    't': '⍊',
+    'u': '∴',
+    'v': '▾',
+    'w': '∵',
+    'x': 'ᙹ',
+    'y': 'ꘘ',
+    'z': 'ᙑ',
+  };
+```
